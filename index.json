@@ -129,6 +129,47 @@
       ]
     },
     {
+      "name": "dsh-design-studio",
+      "title": {
+        "en": "Design Studio",
+        "zh": "设计工作台"
+      },
+      "description": {
+        "en": "Design workbench in the right sidebar: watch web / app / mini program / poster screens generate on a canvas with device frames, click an element or mark it up with a brush to send it to the chat, tweak design tokens with sliders, compare versions, extract a brand design system from a site, turn a design into React / Vue / HTML code checked pixel by pixel, and export share-ready images.",
+        "zh": "右侧栏的设计工作台：在画布上用设备外框看网页 / App / 小程序 / 海报逐屏生成，点选元素或用画笔标注直接发进对话，用滑块调设计变量、对比版本，从网站提取品牌设计系统，把设计转成 React / Vue / HTML 并逐像素校验，导出可分享的图片扫码在手机上看。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCI+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzRENkJGRSIvPgogIDxyZWN0IHg9IjE4IiB5PSIyNiIgd2lkdGg9IjkyIiBoZWlnaHQ9IjcwIiByeD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI3Ii8+CiAgPHBhdGggZD0iTTE4IDQ0IEgxMTAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI3Ii8+CiAgPHJlY3QgeD0iMzQiIHk9IjU2IiB3aWR0aD0iMzAiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWRhc2hhcnJheT0iNyA1Ii8+CiAgPHBhdGggZD0iTTcwIDcwIEw3MCAxMDQgTDc5IDk1IEw4NiAxMTAgTDkzIDEwNyBMODYgOTIgTDk4IDkyIFoiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzRENkJGRSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo=",
+      "author": "orderg-x",
+      "homepage": "https://github.com/OrderG-X/dsh-design-studio#readme",
+      "repository": {
+        "url": "https://github.com/OrderG-X/dsh-design-studio"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "design",
+          "设计",
+          "canvas",
+          "画布",
+          "preview",
+          "预览",
+          "design system",
+          "设计系统",
+          "code",
+          "导出"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.26.0",
+          "publishTimestamp": 1795012783,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
       "name": "@caprimoon/dsh-mcp-settings",
       "title": {
         "en": "MCP Servers",

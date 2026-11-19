@@ -24,9 +24,11 @@ const inlineIcon = (file, mime = 'image/svg+xml') =>
 
 const hindsightTs = await npmVersion('@vectorize-io/hindsight-coding-agents', '0.8.7')
 const windowsTs = await npmVersion('dsh-windows-mcp', '0.2.11')
+const designStudioTs = await npmVersion('dsh-design-studio', '0.26.0')
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const mcpSettingsIcon = inlineIcon(path.join(PROFILE_NM, '@caprimoon/dsh-mcp-settings/icon.svg'))
+const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 
 const index = {
   format: 1,
@@ -94,6 +96,25 @@ const index = {
             commit: 'd1a553cd077fef60b0bebee8afa432192d8aa1a1',
           },
         },
+      ],
+    },
+    {
+      name: 'dsh-design-studio',
+      title: { en: 'Design Studio', zh: '设计工作台' },
+      description: {
+        en: 'Design workbench in the right sidebar: watch web / app / mini program / poster screens generate on a canvas with device frames, click an element or mark it up with a brush to send it to the chat, tweak design tokens with sliders, compare versions, extract a brand design system from a site, turn a design into React / Vue / HTML code checked pixel by pixel, and export share-ready images.',
+        zh: '右侧栏的设计工作台：在画布上用设备外框看网页 / App / 小程序 / 海报逐屏生成，点选元素或用画笔标注直接发进对话，用滑块调设计变量、对比版本，从网站提取品牌设计系统，把设计转成 React / Vue / HTML 并逐像素校验，导出可分享的图片扫码在手机上看。',
+      },
+      icon: designStudioIcon,
+      author: 'orderg-x',
+      homepage: 'https://github.com/OrderG-X/dsh-design-studio#readme',
+      repository: { url: 'https://github.com/OrderG-X/dsh-design-studio' },
+      metadata: {
+        category: 'ui',
+        keywords: ['design', '设计', 'canvas', '画布', 'preview', '预览', 'design system', '设计系统', 'code', '导出'],
+      },
+      versions: [
+        { version: '0.26.0', publishTimestamp: designStudioTs, source: { type: 'npm' } },
       ],
     },
     {

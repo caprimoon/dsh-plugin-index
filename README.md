@@ -1,6 +1,6 @@
 # DSH plugin index
 
-A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin index (format 1) listing four
+A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin index (format 1) listing five
 community bundles. Add it in DSH under **Plugins → Discover → Add index source**:
 
 ```
@@ -13,12 +13,13 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 |---|---|---|
 | `@vectorize-io/hindsight-coding-agents` | 0.8.7 | npm |
 | `@caprimoon/dsh-live-wallpaper` | 1.2.4 | git `caprimoon/dsh-live-wallpaper` @ `d1a553c` (`v1.2.4`) |
+| `dsh-design-studio` | 0.26.0 | npm |
 | `@caprimoon/dsh-mcp-settings` | 1.1.0 | git `caprimoon/dsh-mcp-settings` @ `cf449f5` (`v1.1.0`) |
 | `dsh-windows-mcp` | 0.2.11 | npm |
 
-`index.json` is self-contained: both SVG icons are inlined as base64 `data:` URLs, so there is no separate
-`icons/` directory to host. The two npm packages ship no icon file, so their cards fall back to a letter
-placeholder.
+`index.json` is self-contained: every icon available in a package is inlined as a base64 `data:` URL, so there is
+no separate `icons/` directory to host. `@vectorize-io/hindsight-coding-agents` and `dsh-windows-mcp` ship no icon
+file, so their cards fall back to a letter placeholder.
 
 ## Notes
 

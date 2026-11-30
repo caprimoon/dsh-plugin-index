@@ -1,4 +1,4 @@
-// Build + validate a DSH plugin-market index (format 1) covering four installed bundles.
+// Build + validate a DSH plugin-market index (format 1) covering the bundles installed in my profile.
 // Run with ELECTRON_RUN_AS_NODE=1 and the DSH Electron executable as node.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -25,17 +25,19 @@ const inlineIcon = (file, mime = 'image/svg+xml') =>
 const hindsightTs = await npmVersion('@vectorize-io/hindsight-coding-agents', '0.8.7')
 const windowsTs = await npmVersion('dsh-windows-mcp', '0.2.11')
 const designStudioTs = await npmVersion('dsh-design-studio', '0.26.0')
+const dshMarketTs = await npmVersion('dshmarket', '1.85.1')
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const mcpSettingsIcon = inlineIcon(path.join(PROFILE_NM, '@caprimoon/dsh-mcp-settings/icon.svg'))
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
+const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
 
 const index = {
   format: 1,
   title: { en: 'My DSH plugins', zh: '我的插件' },
   description: {
-    en: 'The four community bundles I use in DeepSeek Harness.',
-    zh: '我在 DeepSeek Harness 里常用的四个社区组合包。',
+    en: 'The community bundles I use in DeepSeek Harness.',
+    zh: '我在 DeepSeek Harness 里常用的社区组合包。',
   },
   metadata: {
     categories: {
@@ -43,6 +45,7 @@ const index = {
       ui: { title: { en: 'Appearance', zh: '界面' } },
       dev: { title: { en: 'Developer tools', zh: '开发工具' } },
       automation: { title: { en: 'Automation', zh: '自动化' } },
+      market: { title: { en: 'Market', zh: '插件市场' } },
     },
     labels: {
       mcp: { title: { en: 'MCP', zh: 'MCP' } },
@@ -162,6 +165,25 @@ const index = {
       },
       versions: [
         { version: '0.2.11', publishTimestamp: windowsTs, source: { type: 'npm' } },
+      ],
+    },
+    {
+      name: 'dshmarket',
+      title: { en: 'dsh-market', zh: '插件市场 dsh-market' },
+      description: {
+        en: 'A visual plugin market inside DSH: browse and search 12,000+ community plugins, one-click install and update, with favourites, groups, diagnostics, backups, and theme switching that applies without a restart.',
+        zh: '装在 DSH 里的可视化插件市场：逛 12,000+ 社区插件，一键安装、一键更新，另有收藏、分组、诊断、备份，主题换完即生效、不用重启。',
+      },
+      icon: dshMarketIcon,
+      author: 'dsh-market',
+      homepage: 'https://dshmarket.com',
+      repository: { url: 'https://github.com/dsh-market/dsh-market' },
+      metadata: {
+        category: 'market',
+        keywords: ['market', 'marketplace', '插件市场', 'discover', '发现', 'install', '安装', 'update', '更新'],
+      },
+      versions: [
+        { version: '1.85.1', publishTimestamp: dshMarketTs, source: { type: 'npm' } },
       ],
     },
   ],

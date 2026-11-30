@@ -5,8 +5,8 @@
     "zh": "我的插件"
   },
   "description": {
-    "en": "The four community bundles I use in DeepSeek Harness.",
-    "zh": "我在 DeepSeek Harness 里常用的四个社区组合包。"
+    "en": "The community bundles I use in DeepSeek Harness.",
+    "zh": "我在 DeepSeek Harness 里常用的社区组合包。"
   },
   "metadata": {
     "categories": {
@@ -32,6 +32,12 @@
         "title": {
           "en": "Automation",
           "zh": "自动化"
+        }
+      },
+      "market": {
+        "title": {
+          "en": "Market",
+          "zh": "插件市场"
         }
       }
     },
@@ -246,6 +252,46 @@
         {
           "version": "0.2.11",
           "publishTimestamp": 1794742070,
+          "source": {
+            "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dshmarket",
+      "title": {
+        "en": "dsh-market",
+        "zh": "插件市场 dsh-market"
+      },
+      "description": {
+        "en": "A visual plugin market inside DSH: browse and search 12,000+ community plugins, one-click install and update, with favourites, groups, diagnostics, backups, and theme switching that applies without a restart.",
+        "zh": "装在 DSH 里的可视化插件市场：逛 12,000+ 社区插件，一键安装、一键更新，另有收藏、分组、诊断、备份，主题换完即生效、不用重启。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idCI+CiAgPHRpdGxlIGlkPSJ0Ij5kc2gtbWFya2V0PC90aXRsZT4KICA8IS0tIFNoYXJlZCBicmFuZCBtYXJrIHdpdGggYXdlc29tZS1kc2gtcGx1Z2luOiB0aGUgYmxvY2sgZ3JpZCB3aXRoIG9uZQogICAgICAgY2lubmFiYXIgYmxvY2sgYmVpbmcgcGx1Z2dlZCBpbi4gLS0+CiAgPHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iI2Y2ZjJlYSIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1LjcgMTYuNykgc2NhbGUoMC4zKSB0cmFuc2xhdGUoLTExMiAtNzgpIj4KICAgIDxnIGZpbGw9IiMyYjI2MjAiPgogICAgICA8cmVjdCB4PSIxMTIiIHk9IjExMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMjEyIiB5PSIxMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICAgIDxyZWN0IHg9IjExMiIgeT0iMjEyIiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIvPgogICAgICA8cmVjdCB4PSIyMTIiIHk9IjIxMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMTEyIiB5PSIzMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICAgIDxyZWN0IHg9IjIxMiIgeT0iMzEyIiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIvPgogICAgICA8cmVjdCB4PSIzMTIiIHk9IjIxMiIgd2lkdGg9Ijg4IiBoZWlnaHQ9Ijg4IiByeD0iMTQiLz4KICAgICAgPHJlY3QgeD0iMzEyIiB5PSIzMTIiIHdpZHRoPSI4OCIgaGVpZ2h0PSI4OCIgcng9IjE0Ii8+CiAgICA8L2c+CiAgICA8cmVjdCB4PSIzNDYiIHk9Ijc4IiB3aWR0aD0iODgiIGhlaWdodD0iODgiIHJ4PSIxNCIgZmlsbD0iI2MwMzkyYiIgdHJhbnNmb3JtPSJyb3RhdGUoOSAzOTAgMTIyKSIvPgogIDwvZz4KPC9zdmc+Cg==",
+      "author": "dsh-market",
+      "homepage": "https://dshmarket.com",
+      "repository": {
+        "url": "https://github.com/dsh-market/dsh-market"
+      },
+      "metadata": {
+        "category": "market",
+        "keywords": [
+          "market",
+          "marketplace",
+          "插件市场",
+          "discover",
+          "发现",
+          "install",
+          "安装",
+          "update",
+          "更新"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.85.1",
+          "publishTimestamp": 1795930907,
           "source": {
             "type": "npm"
           }

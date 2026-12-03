@@ -336,12 +336,12 @@
       },
       "versions": [
         {
-          "version": "1.0.2",
-          "publishTimestamp": 1796267382,
+          "version": "1.0.3",
+          "publishTimestamp": 1796268061,
           "source": {
             "type": "git",
             "url": "https://github.com/caprimoon/dsh-plugin-session-sidebar-delete",
-            "commit": "d69b82a2d09393d1a37c425459e3d745bedc2fdb"
+            "commit": "1f44a0ab344e6994e335ab5c0b4b9612af9610f8"
           }
         }
       ]

@@ -28,7 +28,7 @@ const designStudioTs = await npmVersion('dsh-design-studio', '0.26.0')
 const dshMarketTs = await npmVersion('dshmarket', '1.85.1')
 // Git-sourced bundles have no npm publish time; the commit time of the tagged
 // commit is what the card shows.
-const sessionDeleteTs = 1796267382 // d69b82a, tag v1.0.2, 2026-12-03T03:09:42Z
+const sessionDeleteTs = 1796268061 // 1f44a0a, tag v1.0.3, 2026-12-03T11:21:01Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const mcpSettingsIcon = inlineIcon(path.join(PROFILE_NM, '@caprimoon/dsh-mcp-settings/icon.svg'))
@@ -208,12 +208,12 @@ const index = {
       },
       versions: [
         {
-          version: '1.0.2',
+          version: '1.0.3',
           publishTimestamp: sessionDeleteTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete',
-            commit: 'd69b82a2d09393d1a37c425459e3d745bedc2fdb',
+            commit: '1f44a0ab344e6994e335ab5c0b4b9612af9610f8',
           },
         },
       ],

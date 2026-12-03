@@ -34,6 +34,12 @@
           "zh": "自动化"
         }
       },
+      "sessions": {
+        "title": {
+          "en": "Sessions",
+          "zh": "会话"
+        }
+      },
       "market": {
         "title": {
           "en": "Market",
@@ -294,6 +300,48 @@
           "publishTimestamp": 1795930907,
           "source": {
             "type": "npm"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@caprimoon/dsh-plugin-session-sidebar-delete",
+      "title": {
+        "en": "Sidebar session delete",
+        "zh": "侧边栏删除会话"
+      },
+      "description": {
+        "en": "Delete a session from its sidebar row menu: stops a running agent, then removes the session log, projection cache and workspace accounting, and cascades into the subagent sessions it owns. One entry point only — no conversation-header button, no agent tool.",
+        "zh": "在侧边栏会话行的「…」菜单里删除会话：先停止运行中的任务，再清掉会话日志、投影缓存与工作区记账，并连带删除它拥有的子代理会话。只有一个入口，不占会话标题栏、也不给 AI 删除工具。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic3NkVHJhc2hTdHJva2UiIHgxPSI5IiB5MT0iMTAiIHgyPSIyOCIgeTI9IjI5IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM1OEJDQzgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNjE3QkVCIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8ZyBzdHJva2U9InVybCgjc3NkVHJhc2hTdHJva2UpIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNOCAxMS41aDIwIi8+CiAgICA8cGF0aCBkPSJNMTQuNiAxMS41VjkuNGMwLS44LjctMS40IDEuNC0xLjRoNGMuOCAwIDEuNC42IDEuNCAxLjR2Mi4xIi8+CiAgICA8cGF0aCBkPSJNMTAuNCAxMy40aDE1LjJsLTEuMSAxMy45Yy0uMSAxLjQtMS4zIDIuNS0yLjcgMi41aC03LjZjLTEuNCAwLTIuNi0xLjEtMi43LTIuNUwxMC40IDEzLjRaIi8+CiAgICA8cGF0aCBkPSJNMTUuNiAxNy42djcuMiIvPgogICAgPHBhdGggZD0iTTIwLjQgMTcuNnY3LjIiLz4KICA8L2c+Cjwvc3ZnPgo=",
+      "author": "caprimoon",
+      "homepage": "https://github.com/caprimoon/dsh-plugin-session-sidebar-delete#readme",
+      "repository": {
+        "url": "https://github.com/caprimoon/dsh-plugin-session-sidebar-delete"
+      },
+      "metadata": {
+        "category": "sessions",
+        "keywords": [
+          "session",
+          "delete",
+          "会话",
+          "删除",
+          "sidebar",
+          "侧边栏",
+          "cascade",
+          "级联",
+          "子代理"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1796267382,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/caprimoon/dsh-plugin-session-sidebar-delete",
+            "commit": "d69b82a2d09393d1a37c425459e3d745bedc2fdb"
           }
         }
       ]

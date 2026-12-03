@@ -26,11 +26,15 @@ const hindsightTs = await npmVersion('@vectorize-io/hindsight-coding-agents', '0
 const windowsTs = await npmVersion('dsh-windows-mcp', '0.2.11')
 const designStudioTs = await npmVersion('dsh-design-studio', '0.26.0')
 const dshMarketTs = await npmVersion('dshmarket', '1.85.1')
+// Git-sourced bundles have no npm publish time; the commit time of the tagged
+// commit is what the card shows.
+const sessionDeleteTs = 1796267382 // d69b82a, tag v1.0.2, 2026-12-03T03:09:42Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const mcpSettingsIcon = inlineIcon(path.join(PROFILE_NM, '@caprimoon/dsh-mcp-settings/icon.svg'))
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
+const sessionDeleteIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-session-sidebar-delete/icon.svg')
 
 const index = {
   format: 1,
@@ -45,6 +49,7 @@ const index = {
       ui: { title: { en: 'Appearance', zh: '界面' } },
       dev: { title: { en: 'Developer tools', zh: '开发工具' } },
       automation: { title: { en: 'Automation', zh: '自动化' } },
+      sessions: { title: { en: 'Sessions', zh: '会话' } },
       market: { title: { en: 'Market', zh: '插件市场' } },
     },
     labels: {
@@ -184,6 +189,33 @@ const index = {
       },
       versions: [
         { version: '1.85.1', publishTimestamp: dshMarketTs, source: { type: 'npm' } },
+      ],
+    },
+    {
+      name: '@caprimoon/dsh-plugin-session-sidebar-delete',
+      title: { en: 'Sidebar session delete', zh: '侧边栏删除会话' },
+      description: {
+        en: 'Delete a session from its sidebar row menu: stops a running agent, then removes the session log, projection cache and workspace accounting, and cascades into the subagent sessions it owns. One entry point only — no conversation-header button, no agent tool.',
+        zh: '在侧边栏会话行的「…」菜单里删除会话：先停止运行中的任务，再清掉会话日志、投影缓存与工作区记账，并连带删除它拥有的子代理会话。只有一个入口，不占会话标题栏、也不给 AI 删除工具。',
+      },
+      icon: sessionDeleteIcon,
+      author: 'caprimoon',
+      homepage: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete#readme',
+      repository: { url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete' },
+      metadata: {
+        category: 'sessions',
+        keywords: ['session', 'delete', '会话', '删除', 'sidebar', '侧边栏', 'cascade', '级联', '子代理'],
+      },
+      versions: [
+        {
+          version: '1.0.2',
+          publishTimestamp: sessionDeleteTs,
+          source: {
+            type: 'git',
+            url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete',
+            commit: 'd69b82a2d09393d1a37c425459e3d745bedc2fdb',
+          },
+        },
       ],
     },
   ],

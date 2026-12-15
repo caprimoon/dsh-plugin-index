@@ -1,6 +1,6 @@
 # DSH plugin index
 
-A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin index (format 1) listing seven
+A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin index (format 1) listing five
 community bundles. Add it in DSH under **Plugins → Discover → Add index source**:
 
 ```
@@ -11,17 +11,15 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 
 | Plugin | Version | Source |
 |---|---|---|
-| `@vectorize-io/hindsight-coding-agents` | 0.9.1 | npm |
+| `dsh-auto-memory` | 1.13.0 | npm |
 | `@caprimoon/dsh-live-wallpaper` | 1.2.4 | git `caprimoon/dsh-live-wallpaper` @ `d1a553c` (`v1.2.4`) |
 | `dsh-design-studio` | 2.8.12 | npm |
-| `@caprimoon/dsh-mcp-settings` | 1.1.0 | git `caprimoon/dsh-mcp-settings` @ `cf449f5` (`v1.1.0`) |
-| `dsh-windows-mcp` | 0.2.23 | npm |
 | `dshmarket` | 1.88.2 | npm |
 | `@caprimoon/dsh-plugin-session-sidebar-delete` | 1.1.0 | git `caprimoon/dsh-plugin-session-sidebar-delete` @ `05091d3` (`v1.1.0`) |
 
 `index.json` is self-contained: every icon available in a package is inlined as a base64 `data:` URL, so there is
-no separate `icons/` directory to host. `@vectorize-io/hindsight-coding-agents` and `dsh-windows-mcp` ship no icon
-file, so their cards fall back to a letter placeholder.
+no separate `icons/` directory to host. `dsh-auto-memory` ships no icon file, so its card falls back to a letter
+placeholder.
 
 ## Notes
 
@@ -30,15 +28,17 @@ file, so their cards fall back to a letter placeholder.
   usual compatibility and registry checks still run.
 - `@caprimoon/dsh-live-wallpaper` is developed from a local checkout, which an index cannot express, so this entry
   pins the published tag commit `d1a553c` instead.
-- `@caprimoon/dsh-mcp-settings` is pinned to the remote `v1.1.0` tag commit `cf449f5` rather than to an older local
-  build of the same version, so that the commit is reachable for anyone installing from this index.
+- `@caprimoon/dsh-plugin-session-sidebar-delete` is pinned to the `v1.1.0` tag commit `05091d3`, the first release
+  that loads on DSH 0.3.x; `v1.0.3` and earlier refuse every 0.3 release.
+- `dsh-auto-memory` ships neither an icon nor locale resources, so its card shows the package name and the package's
+  own English description rather than an index-authored title.
 - Indexes are third-party content. DSH validates the JSON format but does not verify the titles, authors, icons or
   sources an index declares — only add sources you trust.
 
 ## Regenerating
 
 `index.json` is produced by `build-index.mjs`, which reads the npm registry for publish timestamps, pulls the icons
-out of the packages, writes the file and then validates it with DSH's own format-1 validator
+out of the local checkouts and the installed packages, writes the file and then validates it with DSH's own format-1 validator
 (`@deepseek-ai/dsh-plugin-market-index`):
 
 ```powershell

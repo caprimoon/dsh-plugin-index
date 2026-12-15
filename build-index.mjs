@@ -22,20 +22,14 @@ async function npmVersion(pkg, version) {
 const inlineIcon = (file, mime = 'image/svg+xml') =>
   `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`
 
-const hindsightTs = await npmVersion('@vectorize-io/hindsight-coding-agents', '0.9.1')
-const windowsTs = await npmVersion('dsh-windows-mcp', '0.2.23')
+const autoMemoryTs = await npmVersion('dsh-auto-memory', '1.13.0')
 const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
-// Git-sourced bundles have no npm publish time; the commit time of the tagged
+// Git-sourced bundles have no npm publish time; the commit time of the pinned
 // commit is what the card shows.
 const sessionDeleteTs = 1797299644 // 05091d3, tag v1.1.0, 2026-12-15T01:54:04Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
-// Both are read from their local checkouts: neither package is installed in the
-// profile any more, and an installed copy is a convenience, not the source of
-// truth. The mcp-settings icon is byte-identical to the one at the pinned
-// commit `cf449f5` (blob 76b7f1b4), so the card shows what that version ships.
-const mcpSettingsIcon = inlineIcon('F:/moon/AI测试/dsh-mcp-settings/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
 const sessionDeleteIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-session-sidebar-delete/icon.svg')
@@ -51,36 +45,27 @@ const index = {
     categories: {
       memory: { title: { en: 'Memory', zh: '记忆' } },
       ui: { title: { en: 'Appearance', zh: '界面' } },
-      dev: { title: { en: 'Developer tools', zh: '开发工具' } },
-      automation: { title: { en: 'Automation', zh: '自动化' } },
       sessions: { title: { en: 'Sessions', zh: '会话' } },
       market: { title: { en: 'Market', zh: '插件市场' } },
-    },
-    labels: {
-      mcp: { title: { en: 'MCP', zh: 'MCP' } },
-      windows: { title: { en: 'Windows', zh: 'Windows' } },
     },
   },
   plugins: [
     {
-      name: '@vectorize-io/hindsight-coding-agents',
-      title: { en: 'Hindsight Coding Agents', zh: 'Hindsight 编码记忆' },
-      description: {
-        en: 'Reflect-only Hindsight long-term memory for coding agents, with automatic background ingestion and no setup CLI.',
-        zh: '给编码代理用的 Hindsight 长期记忆（只做 reflect），后台自动摄取，无需配置 CLI。',
-      },
-      author: 'vectorize.io',
-      homepage: 'https://github.com/vectorize-io/hindsight#readme',
-      repository: {
-        url: 'https://github.com/vectorize-io/hindsight',
-        directory: 'hindsight-integrations/coding-agents',
-      },
+      // This package ships no icon and no locale resources, so the card renders
+      // the package name and its own English description, with a letter
+      // placeholder. Deliberately no title/description override here: an index
+      // that paraphrases a plugin it does not maintain reads as if the author
+      // said it.
+      name: 'dsh-auto-memory',
+      author: 'AskTheWay',
+      homepage: 'https://github.com/AskTheWay/dsh-auto-memory#readme',
+      repository: { url: 'https://github.com/AskTheWay/dsh-auto-memory' },
       metadata: {
         category: 'memory',
-        keywords: ['hindsight', 'memory', '记忆', 'remember', 'recall', 'long-term memory'],
+        keywords: ['memory', '记忆', '长期记忆', '自动记忆', 'markdown', 'recall'],
       },
       versions: [
-        { version: '0.9.1', publishTimestamp: hindsightTs, source: { type: 'npm' } },
+        { version: '1.13.0', publishTimestamp: autoMemoryTs, source: { type: 'npm' } },
       ],
     },
     {
@@ -127,53 +112,6 @@ const index = {
       },
       versions: [
         { version: '2.8.12', publishTimestamp: designStudioTs, source: { type: 'npm' } },
-      ],
-    },
-    {
-      name: '@caprimoon/dsh-mcp-settings',
-      title: { en: 'MCP Servers', zh: 'MCP 服务器' },
-      description: {
-        en: 'An MCP servers page in Settings: list, add, edit, enable, probe, restart and delete the servers of dsh-mcp-manager, with every write persisted to the active profile patch.',
-        zh: '设置里的 MCP 服务器页：列出、新增、编辑、启用、探测、重启和删除 dsh-mcp-manager 的服务器，写入全部落到当前 profile 的 patch。',
-      },
-      icon: mcpSettingsIcon,
-      author: 'caprimoon',
-      homepage: 'https://github.com/caprimoon/dsh-mcp-settings#readme',
-      repository: { url: 'https://github.com/caprimoon/dsh-mcp-settings' },
-      metadata: {
-        category: 'dev',
-        labels: ['mcp'],
-        keywords: ['mcp', 'server', '服务器', 'settings', '设置', '管理'],
-      },
-      versions: [
-        {
-          version: '1.1.0',
-          publishTimestamp: 1795073448,
-          source: {
-            type: 'git',
-            url: 'https://github.com/caprimoon/dsh-mcp-settings',
-            commit: 'cf449f5a82e9e74e1e9beedd38b647ac8a8d2585',
-          },
-        },
-      ],
-    },
-    {
-      name: 'dsh-windows-mcp',
-      title: { en: 'Windows MCP', zh: 'Windows 桌面自动化' },
-      description: {
-        en: 'Windows desktop automation — plugs CursorTouch/Windows-MCP (screenshot, UI automation, input, clipboard, processes, registry) into DSH through the official MCP client bridge.',
-        zh: 'Windows 桌面自动化：通过官方 MCP 客户端桥接把 CursorTouch/Windows-MCP（截图、UI 自动化、输入、剪贴板、进程、注册表）接进 DSH。',
-      },
-      author: 'dsh-windows-mcp contributors',
-      homepage: 'https://github.com/helloHub1212/dsh-windows-mcp#readme',
-      repository: { url: 'https://github.com/helloHub1212/dsh-windows-mcp' },
-      metadata: {
-        category: 'automation',
-        labels: ['mcp', 'windows'],
-        keywords: ['windows', 'mcp', 'automation', '自动化', 'screenshot', '截图', 'computer use'],
-      },
-      versions: [
-        { version: '0.2.23', publishTimestamp: windowsTs, source: { type: 'npm' } },
       ],
     },
     {

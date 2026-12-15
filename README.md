@@ -11,12 +11,12 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 
 | Plugin | Version | Source |
 |---|---|---|
-| `@vectorize-io/hindsight-coding-agents` | 0.8.7 | npm |
+| `@vectorize-io/hindsight-coding-agents` | 0.9.1 | npm |
 | `@caprimoon/dsh-live-wallpaper` | 1.2.4 | git `caprimoon/dsh-live-wallpaper` @ `d1a553c` (`v1.2.4`) |
-| `dsh-design-studio` | 0.26.0 | npm |
+| `dsh-design-studio` | 2.8.12 | npm |
 | `@caprimoon/dsh-mcp-settings` | 1.1.0 | git `caprimoon/dsh-mcp-settings` @ `cf449f5` (`v1.1.0`) |
-| `dsh-windows-mcp` | 0.2.11 | npm |
-| `dshmarket` | 1.85.1 | npm |
+| `dsh-windows-mcp` | 0.2.23 | npm |
+| `dshmarket` | 1.88.2 | npm |
 | `@caprimoon/dsh-plugin-session-sidebar-delete` | 1.1.0 | git `caprimoon/dsh-plugin-session-sidebar-delete` @ `05091d3` (`v1.1.0`) |
 
 `index.json` is self-contained: every icon available in a package is inlined as a base64 `data:` URL, so there is

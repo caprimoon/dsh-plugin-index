@@ -22,10 +22,10 @@ async function npmVersion(pkg, version) {
 const inlineIcon = (file, mime = 'image/svg+xml') =>
   `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`
 
-const hindsightTs = await npmVersion('@vectorize-io/hindsight-coding-agents', '0.8.7')
-const windowsTs = await npmVersion('dsh-windows-mcp', '0.2.11')
-const designStudioTs = await npmVersion('dsh-design-studio', '0.26.0')
-const dshMarketTs = await npmVersion('dshmarket', '1.85.1')
+const hindsightTs = await npmVersion('@vectorize-io/hindsight-coding-agents', '0.9.1')
+const windowsTs = await npmVersion('dsh-windows-mcp', '0.2.23')
+const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
+const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 // Git-sourced bundles have no npm publish time; the commit time of the tagged
 // commit is what the card shows.
 const sessionDeleteTs = 1797299644 // 05091d3, tag v1.1.0, 2026-12-15T01:54:04Z
@@ -80,7 +80,7 @@ const index = {
         keywords: ['hindsight', 'memory', '记忆', 'remember', 'recall', 'long-term memory'],
       },
       versions: [
-        { version: '0.8.7', publishTimestamp: hindsightTs, source: { type: 'npm' } },
+        { version: '0.9.1', publishTimestamp: hindsightTs, source: { type: 'npm' } },
       ],
     },
     {
@@ -126,7 +126,7 @@ const index = {
         keywords: ['design', '设计', 'canvas', '画布', 'preview', '预览', 'design system', '设计系统', 'code', '导出'],
       },
       versions: [
-        { version: '0.26.0', publishTimestamp: designStudioTs, source: { type: 'npm' } },
+        { version: '2.8.12', publishTimestamp: designStudioTs, source: { type: 'npm' } },
       ],
     },
     {
@@ -173,7 +173,7 @@ const index = {
         keywords: ['windows', 'mcp', 'automation', '自动化', 'screenshot', '截图', 'computer use'],
       },
       versions: [
-        { version: '0.2.11', publishTimestamp: windowsTs, source: { type: 'npm' } },
+        { version: '0.2.23', publishTimestamp: windowsTs, source: { type: 'npm' } },
       ],
     },
     {
@@ -192,7 +192,7 @@ const index = {
         keywords: ['market', 'marketplace', '插件市场', 'discover', '发现', 'install', '安装', 'update', '更新'],
       },
       versions: [
-        { version: '1.85.1', publishTimestamp: dshMarketTs, source: { type: 'npm' } },
+        { version: '1.88.2', publishTimestamp: dshMarketTs, source: { type: 'npm' } },
       ],
     },
     {

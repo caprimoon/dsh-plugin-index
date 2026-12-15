@@ -28,10 +28,14 @@ const designStudioTs = await npmVersion('dsh-design-studio', '0.26.0')
 const dshMarketTs = await npmVersion('dshmarket', '1.85.1')
 // Git-sourced bundles have no npm publish time; the commit time of the tagged
 // commit is what the card shows.
-const sessionDeleteTs = 1796268061 // 1f44a0a, tag v1.0.3, 2026-12-03T11:21:01Z
+const sessionDeleteTs = 1797299644 // 05091d3, tag v1.1.0, 2026-12-15T01:54:04Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
-const mcpSettingsIcon = inlineIcon(path.join(PROFILE_NM, '@caprimoon/dsh-mcp-settings/icon.svg'))
+// Both are read from their local checkouts: neither package is installed in the
+// profile any more, and an installed copy is a convenience, not the source of
+// truth. The mcp-settings icon is byte-identical to the one at the pinned
+// commit `cf449f5` (blob 76b7f1b4), so the card shows what that version ships.
+const mcpSettingsIcon = inlineIcon('F:/moon/AI测试/dsh-mcp-settings/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
 const sessionDeleteIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-session-sidebar-delete/icon.svg')
@@ -208,12 +212,12 @@ const index = {
       },
       versions: [
         {
-          version: '1.0.3',
+          version: '1.1.0',
           publishTimestamp: sessionDeleteTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete',
-            commit: '1f44a0ab344e6994e335ab5c0b4b9612af9610f8',
+            commit: '05091d3797d89cee3440b4bba9600d179e630f63',
           },
         },
       ],

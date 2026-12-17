@@ -27,13 +27,13 @@ const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 // Git-sourced bundles have no npm publish time; the commit time of the pinned
 // commit is what the card shows.
-const sessionDeleteTs = 1797299644 // 05091d3, tag v1.1.0, 2026-12-15T01:54:04Z
+const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33Z
 const zentaoPanelTs = 1797487451 // fa772a4, 2026-12-17T06:04:11Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
-const sessionDeleteIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-session-sidebar-delete/icon.svg')
+const sidebarActivityIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-sidebar-activity/icon.svg')
 const zentaoPanelIcon = inlineIcon('F:/moon/AI测试/dsh-zentao-panel/icon.svg')
 
 const index = {
@@ -137,28 +137,28 @@ const index = {
       ],
     },
     {
-      name: '@caprimoon/dsh-plugin-session-sidebar-delete',
-      title: { en: 'Sidebar session delete', zh: '侧边栏删除会话' },
+      name: '@caprimoon/dsh-plugin-sidebar-activity',
+      title: { en: 'Sidebar activity', zh: '侧边栏活动' },
       description: {
-        en: 'Delete a session from its sidebar row menu: stops a running agent, then removes the session log, projection cache and workspace accounting, and cascades into the subagent sessions it owns. One entry point only — no conversation-header button, no agent tool.',
-        zh: '在侧边栏会话行的「…」菜单里删除会话：先停止运行中的任务，再清掉会话日志、投影缓存与工作区记账，并连带删除它拥有的子代理会话。只有一个入口，不占会话标题栏、也不给 AI 删除工具。',
+        en: 'See which workspace is still running and which has an unread completion straight on its folder row, collapsed or expanded, with a loader that matches the session rows. The row menu still deletes a session together with the subagent sessions it owns — one entry point, no conversation-header button, no agent tool.',
+        zh: '在侧边栏直接看出哪个工作区还在跑、哪个有看完未读的会话，文件夹收起也照样显示，加载环与会话行一致。会话行的「…」菜单仍可删除会话并连带它拥有的子代理会话，只有这一个入口，不占标题栏、也不给 AI 删除工具。',
       },
-      icon: sessionDeleteIcon,
+      icon: sidebarActivityIcon,
       author: 'caprimoon',
-      homepage: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete#readme',
-      repository: { url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete' },
+      homepage: 'https://github.com/caprimoon/dsh-plugin-sidebar-activity#readme',
+      repository: { url: 'https://github.com/caprimoon/dsh-plugin-sidebar-activity' },
       metadata: {
         category: 'sessions',
-        keywords: ['session', 'delete', '会话', '删除', 'sidebar', '侧边栏', 'cascade', '级联', '子代理'],
+        keywords: ['workspace', '工作区', 'status', '状态', 'loading', '运行中', 'unread', '未读', 'sidebar', '侧边栏', 'session', 'delete', '删除'],
       },
       versions: [
         {
-          version: '1.1.0',
-          publishTimestamp: sessionDeleteTs,
+          version: '1.2.0',
+          publishTimestamp: sidebarActivityTs,
           source: {
             type: 'git',
-            url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete',
-            commit: '05091d3797d89cee3440b4bba9600d179e630f63',
+            url: 'https://github.com/caprimoon/dsh-plugin-sidebar-activity',
+            commit: 'ab694baf0898c4b6eb2ecf234dfbed7bcb7943ba',
           },
         },
       ],

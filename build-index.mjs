@@ -28,11 +28,13 @@ const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 // Git-sourced bundles have no npm publish time; the commit time of the pinned
 // commit is what the card shows.
 const sessionDeleteTs = 1797299644 // 05091d3, tag v1.1.0, 2026-12-15T01:54:04Z
+const zentaoPanelTs = 1797487451 // fa772a4, 2026-12-17T06:04:11Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
 const sessionDeleteIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-session-sidebar-delete/icon.svg')
+const zentaoPanelIcon = inlineIcon('F:/moon/AI测试/dsh-zentao-panel/icon.svg')
 
 const index = {
   format: 1,
@@ -47,6 +49,7 @@ const index = {
       ui: { title: { en: 'Appearance', zh: '界面' } },
       sessions: { title: { en: 'Sessions', zh: '会话' } },
       market: { title: { en: 'Market', zh: '插件市场' } },
+      work: { title: { en: 'Work & tickets', zh: '工作与工单' } },
     },
   },
   plugins: [
@@ -156,6 +159,33 @@ const index = {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-plugin-session-sidebar-delete',
             commit: '05091d3797d89cee3440b4bba9600d179e630f63',
+          },
+        },
+      ],
+    },
+    {
+      name: 'dsh-zentao-panel',
+      title: { en: 'ZenTao worklist', zh: '禅道待办' },
+      description: {
+        en: 'Your open ZenTao tasks and Bugs in the sidebar, with a badge that turns red when something is overdue or due today. Start a task in the matching workspace, finish it with hours and a note, resolve a Bug using the resolutions ZenTao itself offers, or add a comment — every write shows its plan first and is confirmed by reading the record back. The same capabilities ship as agent tools, dry-run by default.',
+        zh: '侧栏看板展示你在禅道的未完成任务与未关闭 Bug，逾期或今天到期会亮红点。可以一键开工（按项目关键字切到对应工作区）、完成任务（工时+备注）、解决 Bug（选项取自禅道真实表单）、加备注——写回都先出计划，提交后回读确认。同一套能力也以 agent 工具开放，默认 dry-run。',
+      },
+      icon: zentaoPanelIcon,
+      author: 'caprimoon',
+      homepage: 'https://github.com/caprimoon/dsh-zentao-panel#readme',
+      repository: { url: 'https://github.com/caprimoon/dsh-zentao-panel' },
+      metadata: {
+        category: 'work',
+        keywords: ['zentao', '禅道', 'worklist', '待办', '任务', 'bug', '工作区', 'workspace', 'agent tools'],
+      },
+      versions: [
+        {
+          version: '0.9.0',
+          publishTimestamp: zentaoPanelTs,
+          source: {
+            type: 'git',
+            url: 'https://github.com/caprimoon/dsh-zentao-panel',
+            commit: 'fa772a4a53e5b7672bd4a61c73fcd6574b1d090b',
           },
         },
       ],

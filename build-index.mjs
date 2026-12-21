@@ -5,7 +5,15 @@ import path from 'node:path'
 
 const OUT_DIR = 'F:/moon/AI测试/dsh-plugin-index'
 const PROFILE_NM = 'C:/Users/Administrator/.dsh/profiles/desktop/node_modules'
-const VALIDATOR = 'D:/software/deepseek harness/resources/app.asar/dsh/node_modules/@deepseek-ai/dsh-plugin-market-index/lib/index.js'
+// DSH 升级会在 app/ 与 app.asar/ 之间来回搬，按存在的那份取
+const DSH_RESOURCES = process.env.DSH_RESOURCES_DIR ?? 'D:/software/deepseek harness/resources'
+const VALIDATOR = [
+  path.join(DSH_RESOURCES, 'app/dsh/node_modules/@deepseek-ai/dsh-plugin-market-index/lib/index.js'),
+  path.join(DSH_RESOURCES, 'app.asar/dsh/node_modules/@deepseek-ai/dsh-plugin-market-index/lib/index.js'),
+].find((file) => fs.existsSync(file))
+if (VALIDATOR === undefined) {
+  throw new Error(`找不到 dsh-plugin-market-index 校验器，检查 ${DSH_RESOURCES}/app/dsh/node_modules`)
+}
 
 const REGISTRY = 'https://registry.npmjs.org'
 
@@ -28,7 +36,7 @@ const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 // Git-sourced bundles have no npm publish time; the commit time of the pinned
 // commit is what the card shows.
 const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33Z
-const zentaoPanelTs = 1797487451 // fa772a4, 2026-12-17T06:04:11Z
+const zentaoPanelTs = 1797824352 // 4f266f6, 2026-12-21T03:39:12.000Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
@@ -180,12 +188,12 @@ const index = {
       },
       versions: [
         {
-          version: '0.9.0',
+          version: '0.10.0',
           publishTimestamp: zentaoPanelTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-zentao-panel',
-            commit: 'fa772a4a53e5b7672bd4a61c73fcd6574b1d090b',
+            commit: '4f266f61503d5fb27671d2d1f42b8e5dd9cb1ef9',
           },
         },
       ],

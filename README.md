@@ -1,7 +1,7 @@
 # DSH plugin index
 
 A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin index (format 1) that mirrors the
-community bundles installed in this machine's desktop profile — ten entries, each pinned to the exact version and
+community bundles installed in this machine's desktop profile — eleven entries, each pinned to the exact version and
 source the profile actually runs. Add it in DSH under **Plugins → Discover → Add index source**:
 
 ```
@@ -22,10 +22,11 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 | `dsh-context` | 0.97.0 | npm |
 | `dsh-union-search` | 0.41.84 | npm |
 | `dsh-infinite-gen-n` | 2.9.0 | git `Minglink/dsh-infinite-gen-n` @ `c7d60f4` |
+| `dsh-saynext` | 0.2.5-fork.4 | git `caprimoon/dsh-saynext` @ `b77246d` (`v0.2.5-fork.4`) |
 
 `index.json` is self-contained: every icon small enough for the format is inlined as a base64 `data:` URL, so there is
-no separate `icons/` directory to host. `dsh-auto-memory`, `dsh-union-search` and `dsh-infinite-gen-n` ship no icon
-file, so their cards fall back to a letter placeholder.
+no separate `icons/` directory to host. `dsh-auto-memory`, `dsh-union-search`, `dsh-infinite-gen-n` and `dsh-saynext`
+ship no icon file, so their cards fall back to a letter placeholder.
 
 ## Notes
 
@@ -48,6 +49,10 @@ file, so their cards fall back to a letter placeholder.
   commit pnpm resolved, `c7d60f4`, so the card installs the same tree the profile runs.
 - `dsh-agent-team-presets` ships a 236 KiB `icon.webp`, and format 1 refuses an inline `data:` icon above 32 KiB
   decoded, so its icon is an absolute URL pinned to `6ae5322` — the commit npm published `0.4.3` from (`gitHead`).
+- `dsh-saynext` is **my own fork** of `mantonlove/dsh-saynext` `0.2.4`: the statistics panel and the feedback upload
+  are removed, and the settings live on the bundle's page in Plugins. The profile installs it from a local `link:`
+  checkout, so this entry pins the published `v0.2.5-fork.4` commit `b77246d`; the checkout may be ahead of that tag.
+  Its title and description come verbatim from the fork's own `locale/*.json`.
 - Indexes are third-party content. DSH validates the JSON format but does not verify the titles, authors, icons or
   sources an index declares — only add sources you trust.
 

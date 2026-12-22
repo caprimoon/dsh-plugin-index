@@ -41,6 +41,8 @@ const unionSearchTs = await npmVersion('dsh-union-search', '0.41.84')
 const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33Z
 const zentaoPanelTs = 1797824352 // 4f266f6, 2026-12-21T03:39:12.000Z
 const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
+// My own fork of mantonlove/dsh-saynext: no statistics panel, no upload.
+const saynextTs = 1797932352 // b77246d, tag v0.2.5-fork.4, 2026-12-22T09:39:12Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
@@ -287,6 +289,40 @@ const index = {
             type: 'git',
             url: 'https://github.com/Minglink/dsh-infinite-gen-n',
             commit: 'c7d60f42849e83f83896adf9fe93c1b15a5c919e',
+          },
+        },
+      ],
+    },
+    {
+      // Fork of mantonlove/dsh-saynext with the statistics panel and the
+      // feedback upload removed. Title and description are copied verbatim from
+      // the package's own locale/zh.json and locale/en.json. The profile still
+      // installs this one from a local link checkout, so the pinned commit can
+      // lag the checkout; tag v0.2.5-fork.4 is what this entry offers.
+      name: 'dsh-saynext',
+      title: {
+        en: 'SayNext next-line suggestions',
+        zh: 'SayNext 下一句建议',
+      },
+      description: {
+        en: "After a turn ends, the current session's model drafts what you will likely say next: shown as ghost text, Enter takes it into the input, a second Enter sends it. The bundle page controls the candidate count (1-5, default 2) and the generation model (the session model by default). This fork has no statistics panel and uploads nothing to any third party.",
+        zh: '在一轮回答结束后，用当前会话的模型替你想好下一句：灰字显示，回车收下，再回车发送。插件详情页可调候选条数（1~5，默认 2）与生成模型（默认跟随当前会话）。本二开分支不带统计面板，也不向任何第三方上传数据。',
+      },
+      author: 'caprimoon',
+      homepage: 'https://github.com/caprimoon/dsh-saynext#readme',
+      repository: { url: 'https://github.com/caprimoon/dsh-saynext' },
+      metadata: {
+        category: 'prompt',
+        keywords: ['suggestion', '下一句', 'composer', '输入框', 'prediction', '建议', 'fork'],
+      },
+      versions: [
+        {
+          version: '0.2.5-fork.4',
+          publishTimestamp: saynextTs,
+          source: {
+            type: 'git',
+            url: 'https://github.com/caprimoon/dsh-saynext',
+            commit: 'b77246d0b00a74a3ce385af64ab84454361116c1',
           },
         },
       ],

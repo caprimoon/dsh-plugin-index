@@ -42,7 +42,7 @@ const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33
 const zentaoPanelTs = 1797824352 // 4f266f6, 2026-12-21T03:39:12.000Z
 const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
 // My own fork of mantonlove/dsh-saynext: no statistics panel, no upload.
-const nextlineTs = 1797934132 // cc2f57e, tag v0.2.5-fork.7, 2026-12-22T10:08:52Z
+const nextlineTs = 1797937894 // 7c38e31, tag v0.2.5-fork.8, 2026-12-22T11:11:34Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
@@ -298,7 +298,7 @@ const index = {
       // feedback upload removed. Title and description are copied verbatim from
       // the package's own locale/zh.json and locale/en.json. The profile still
       // installs this one from a local link checkout, so the pinned commit can
-      // lag the checkout; tag v0.2.5-fork.7 is what this entry offers.
+      // lag the checkout; tag v0.2.5-fork.8 is what this entry offers.
       name: 'dsh-nextline',
       title: {
         en: 'Nextline next-line suggestions',
@@ -317,12 +317,12 @@ const index = {
       },
       versions: [
         {
-          version: '0.2.5-fork.7',
+          version: '0.2.5-fork.8',
           publishTimestamp: nextlineTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-nextline',
-            commit: 'cc2f57efe703f7d68751acf2f84447cf3221110c',
+            commit: '7c38e31a3fc7c46a142baef2cf728cb17fb26246',
           },
         },
       ],

@@ -459,19 +459,19 @@
       ]
     },
     {
-      "name": "dsh-saynext",
+      "name": "dsh-nextline",
       "title": {
-        "en": "SayNext next-line suggestions",
-        "zh": "SayNext 下一句建议"
+        "en": "Nextline next-line suggestions",
+        "zh": "Nextline 下一句建议"
       },
       "description": {
         "en": "After a turn ends, the current session's model drafts what you will likely say next: shown as ghost text, Enter takes it into the input, a second Enter sends it. The bundle page controls the candidate count (1-5, default 2) and the generation model (the session model by default). This fork has no statistics panel and uploads nothing to any third party.",
-        "zh": "在一轮回答结束后，用当前会话的模型替你想好下一句：灰字显示，回车收下，再回车发送。插件详情页可调候选条数（1~5，默认 2）与生成模型（默认跟随当前会话）。本二开分支不带统计面板，也不向任何第三方上传数据。"
+        "zh": "在一轮回答结束后，用当前会话的模型替你想好下一句：灰字显示，回车收下，再回车发送。插件详情页可调候选条数（1~5，默认 2）与生成模型（默认跟随当前会话）。本分支不带统计面板，也不向任何第三方上传数据。"
       },
       "author": "caprimoon",
-      "homepage": "https://github.com/caprimoon/dsh-saynext#readme",
+      "homepage": "https://github.com/caprimoon/dsh-nextline#readme",
       "repository": {
-        "url": "https://github.com/caprimoon/dsh-saynext"
+        "url": "https://github.com/caprimoon/dsh-nextline"
       },
       "metadata": {
         "category": "prompt",
@@ -487,12 +487,12 @@
       },
       "versions": [
         {
-          "version": "0.2.5-fork.4",
-          "publishTimestamp": 1797932352,
+          "version": "0.2.5-fork.6",
+          "publishTimestamp": 1797933907,
           "source": {
             "type": "git",
-            "url": "https://github.com/caprimoon/dsh-saynext",
-            "commit": "b77246d0b00a74a3ce385af64ab84454361116c1"
+            "url": "https://github.com/caprimoon/dsh-nextline",
+            "commit": "f16023e359927e07ab0801ae44fcd41bd9986695"
           }
         }
       ]

@@ -22,7 +22,7 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 | `dsh-context` | 0.97.0 | npm |
 | `dsh-union-search` | 0.41.84 | npm |
 | `dsh-infinite-gen-n` | 2.9.0 | git `Minglink/dsh-infinite-gen-n` @ `c7d60f4` |
-| `dsh-nextline` | 1.0.0 | git `caprimoon/dsh-nextline` @ `5460a70` (`v1.0.0`) |
+| `dsh-nextline` | 1.0.1 | git `caprimoon/dsh-nextline` @ `477cc97` (`v1.0.1`) |
 
 `index.json` is self-contained: every icon small enough for the format is inlined as a base64 `data:` URL, so there is
 no separate `icons/` directory to host. `dsh-auto-memory`, `dsh-union-search` and `dsh-infinite-gen-n` ship no icon
@@ -51,7 +51,7 @@ file, so their cards fall back to a letter placeholder.
   decoded, so its icon is an absolute URL pinned to `6ae5322` — the commit npm published `0.4.3` from (`gitHead`).
 - `dsh-nextline` is **my own fork** of `mantonlove/dsh-saynext` `0.2.4` (renamed from `dsh-saynext`): the statistics
   panel and the feedback upload are removed, and the settings live on the bundle's page in Plugins. The profile
-  installs it from a local `link:` checkout, so this entry pins the published `v1.0.0` commit `5460a70`; the
+  installs it from a local `link:` checkout, so this entry pins the published `v1.0.1` commit `477cc97`; the
   checkout may be ahead of that tag. Its title and description come verbatim from the fork's own `locale/*.json`.
 - Indexes are third-party content. DSH validates the JSON format but does not verify the titles, authors, icons or
   sources an index declares — only add sources you trust.

@@ -460,6 +460,7 @@
     },
     {
       "name": "dsh-nextline",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik5leHRsaW5lIG5leHQtbGluZSBzdWdnZXN0aW9uIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibmxUaWxlIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRhN2JmNyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyYjRmYTgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1IiBmaWxsPSJ1cmwoI25sVGlsZSkiLz4KICA8cmVjdCB4PSIxNSIgeT0iMTgiIHdpZHRoPSIyNyIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjYyIi8+CiAgPHJlY3QgeD0iMTUiIHk9IjI4LjUiIHdpZHRoPSIxNyIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjM0Ii8+CiAgPHJlY3QgeD0iMTEuNSIgeT0iNDAuNSIgd2lkdGg9IjQxIiBoZWlnaHQ9IjE0IiByeD0iNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8cGF0aCBkPSJNMjAgNDQuNXY2IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTMyIDQ3aDkuNWEyLjYgMi42IDAgMCAwIDIuNi0yLjZWNDMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
       "title": {
         "en": "Nextline next-line suggestions",
         "zh": "Nextline 下一句建议"
@@ -487,12 +488,12 @@
       },
       "versions": [
         {
-          "version": "0.2.5-fork.8",
-          "publishTimestamp": 1797937894,
+          "version": "1.0.0",
+          "publishTimestamp": 1797938601,
           "source": {
             "type": "git",
             "url": "https://github.com/caprimoon/dsh-nextline",
-            "commit": "7c38e31a3fc7c46a142baef2cf728cb17fb26246"
+            "commit": "5460a70a68d6190b639a5a2b19dee5b90a6c9dda"
           }
         }
       ]

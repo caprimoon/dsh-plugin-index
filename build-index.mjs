@@ -42,7 +42,7 @@ const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33
 const zentaoPanelTs = 1797824352 // 4f266f6, 2026-12-21T03:39:12.000Z
 const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
 // My own fork of mantonlove/dsh-saynext: no statistics panel, no upload.
-const nextlineTs = 1797937894 // 7c38e31, tag v0.2.5-fork.8, 2026-12-22T11:11:34Z
+const nextlineTs = 1797938601 // 5460a70, tag v1.0.0, 2026-12-22T11:23:21Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
@@ -50,6 +50,7 @@ const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.sv
 const sidebarActivityIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-sidebar-activity/icon.svg')
 const zentaoPanelIcon = inlineIcon('F:/moon/AI测试/dsh-zentao-panel/icon.svg')
 const contextIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-context/icon.svg'))
+const nextlineIcon = inlineIcon('F:/moon/AI测试/dsh-nextline/icon.svg')
 // `dsh-agent-team-presets` ships a 236 KiB WebP, and format 1 caps an inline
 // data: icon at 32 KiB decoded, so its icon stays an absolute URL pinned to the
 // commit npm published 0.4.3 from (gitHead 6ae5322).
@@ -298,8 +299,9 @@ const index = {
       // feedback upload removed. Title and description are copied verbatim from
       // the package's own locale/zh.json and locale/en.json. The profile still
       // installs this one from a local link checkout, so the pinned commit can
-      // lag the checkout; tag v0.2.5-fork.8 is what this entry offers.
+      // lag the checkout; tag v1.0.0 is what this entry offers.
       name: 'dsh-nextline',
+      icon: nextlineIcon,
       title: {
         en: 'Nextline next-line suggestions',
         zh: 'Nextline 下一句建议',
@@ -317,12 +319,12 @@ const index = {
       },
       versions: [
         {
-          version: '0.2.5-fork.8',
+          version: '1.0.0',
           publishTimestamp: nextlineTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-nextline',
-            commit: '7c38e31a3fc7c46a142baef2cf728cb17fb26246',
+            commit: '5460a70a68d6190b639a5a2b19dee5b90a6c9dda',
           },
         },
       ],

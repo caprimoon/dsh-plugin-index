@@ -33,16 +33,26 @@ const inlineIcon = (file, mime = 'image/svg+xml') =>
 const autoMemoryTs = await npmVersion('dsh-auto-memory', '1.13.0')
 const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
+const agentTeamTs = await npmVersion('dsh-agent-team-presets', '0.4.3')
+const contextTs = await npmVersion('dsh-context', '0.97.0')
+const unionSearchTs = await npmVersion('dsh-union-search', '0.41.84')
 // Git-sourced bundles have no npm publish time; the commit time of the pinned
 // commit is what the card shows.
 const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33Z
 const zentaoPanelTs = 1797824352 // 4f266f6, 2026-12-21T03:39:12.000Z
+const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
 
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
 const sidebarActivityIcon = inlineIcon('F:/moon/AI测试/dsh-plugin-sidebar-activity/icon.svg')
 const zentaoPanelIcon = inlineIcon('F:/moon/AI测试/dsh-zentao-panel/icon.svg')
+const contextIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-context/icon.svg'))
+// `dsh-agent-team-presets` ships a 236 KiB WebP, and format 1 caps an inline
+// data: icon at 32 KiB decoded, so its icon stays an absolute URL pinned to the
+// commit npm published 0.4.3 from (gitHead 6ae5322).
+const agentTeamIcon =
+  'https://raw.githubusercontent.com/bloodarea/dsh-agent-team-presets/6ae5322870cc8ac23f3d2ae76973694444629b61/icon.webp'
 
 const index = {
   format: 1,
@@ -58,6 +68,10 @@ const index = {
       sessions: { title: { en: 'Sessions', zh: '会话' } },
       market: { title: { en: 'Market', zh: '插件市场' } },
       work: { title: { en: 'Work & tickets', zh: '工作与工单' } },
+      agents: { title: { en: 'Agent teams', zh: '智能体团队' } },
+      context: { title: { en: 'Context', zh: '上下文' } },
+      search: { title: { en: 'Search', zh: '搜索' } },
+      prompt: { title: { en: 'Prompts & presets', zh: '提示词与预设' } },
     },
   },
   plugins: [
@@ -194,6 +208,85 @@ const index = {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-zentao-panel',
             commit: '4f266f61503d5fb27671d2d1f42b8e5dd9cb1ef9',
+          },
+        },
+      ],
+    },
+    {
+      // title/description are the package's own `locale/en.json` and
+      // `locale/zh.json` `meta` strings, copied verbatim rather than paraphrased.
+      name: 'dsh-agent-team-presets',
+      title: { en: 'Agent team presets', zh: '智能体团队预设' },
+      description: {
+        en: 'Reusable Agent Team presets for DeepSeek Harness: a captain plus members with their own prompt, model, reasoning effort, and tools.',
+        zh: '为 DeepSeek Harness 配置可复用的智能体团队预设：队长 + 队员，每个队员有自己的提示词、模型、思考强度和工具。',
+      },
+      icon: agentTeamIcon,
+      author: 'bloodarea',
+      homepage: 'https://github.com/bloodarea/dsh-agent-team-presets#readme',
+      repository: { url: 'https://github.com/bloodarea/dsh-agent-team-presets' },
+      metadata: {
+        category: 'agents',
+        keywords: ['agent team', '智能体团队', 'preset', '预设', 'captain', '队长', 'subagent', '子代理', 'model', '模型'],
+      },
+      versions: [{ version: '0.4.3', publishTimestamp: agentTeamTs, source: { type: 'npm' } }],
+    },
+    {
+      // Same rule: the package's own locale strings, verbatim.
+      name: 'dsh-context',
+      title: { en: 'Context (dsh-context)', zh: '上下文 (dsh-context)' },
+      description: {
+        en: 'DeepSeek Harness officially recommended context insight and management plugin provides a context browser, context trends, a multi-agent collaboration view, key context event insights, cross-session statistics, and tool call and command activity, giving you a complete picture of context composition, token usage, and evolution.',
+        zh: 'DeepSeek Harness官方推荐的上下文洞察与管理插件：提供上下文浏览器、上下文趋势、多Agent协作视图、关键上下文事件透视、跨会话统计，以及工具调用与命令动态，全面掌握上下文构成、Token使用与演变。',
+      },
+      icon: contextIcon,
+      author: 'bowenliang123',
+      homepage: 'https://github.com/bowenliang123/dsh-context',
+      repository: { url: 'https://github.com/bowenliang123/dsh-context' },
+      metadata: {
+        category: 'context',
+        keywords: ['context', '上下文', 'token', '统计', 'insight', '洞察', 'dashboard', '仪表盘', 'usage', '用量'],
+      },
+      versions: [{ version: '0.97.0', publishTimestamp: contextTs, source: { type: 'npm' } }],
+    },
+    {
+      // Same rule: the package's own locale strings, verbatim. It ships no icon,
+      // so the card falls back to a letter placeholder.
+      name: 'dsh-union-search',
+      title: { en: 'Union Search', zh: '联合搜索' },
+      description: {
+        en: 'Union of free keyless search engines and many professional paid search APIs, with smart routing and failure-aware fallback.',
+        zh: '免费引擎与多种专业付费搜索 API 的联合体，带自动路由与失败回退。',
+      },
+      author: 'drscrewdriver',
+      homepage: 'https://github.com/drscrewdriver/dsh-union-search#readme',
+      repository: { url: 'https://github.com/drscrewdriver/dsh-union-search' },
+      metadata: {
+        category: 'search',
+        keywords: ['search', '搜索', 'web search', '联网搜索', 'bing', 'duckduckgo', 'engine', '引擎', 'fallback', '回退'],
+      },
+      versions: [{ version: '0.41.84', publishTimestamp: unionSearchTs, source: { type: 'npm' } }],
+    },
+    {
+      // Ships no locale bundle and no icon, so the card keeps the package name and
+      // the package's own Chinese description. The profile installs it from the
+      // default branch; this entry pins the commit the lockfile resolved.
+      name: 'dsh-infinite-gen-n',
+      author: 'Minglink',
+      homepage: 'https://github.com/Minglink/dsh-infinite-gen-n#readme',
+      repository: { url: 'https://github.com/Minglink/dsh-infinite-gen-n' },
+      metadata: {
+        category: 'prompt',
+        keywords: ['prompt', '提示词', 'agent preset', '智能体预设', 'knowledge base', '知识库', 'specialists', '专家'],
+      },
+      versions: [
+        {
+          version: '2.9.0',
+          publishTimestamp: infiniteGenTs,
+          source: {
+            type: 'git',
+            url: 'https://github.com/Minglink/dsh-infinite-gen-n',
+            commit: 'c7d60f42849e83f83896adf9fe93c1b15a5c919e',
           },
         },
       ],

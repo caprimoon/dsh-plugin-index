@@ -12,7 +12,7 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 
 | Plugin | Version | Source |
 |---|---|---|
-| `dsh-auto-memory` | 1.13.0-fork.3 | git `caprimoon/dsh-auto-memory-fork` @ `fa5ba9e` (`v1.13.0-fork.3`) |
+| `dsh-auto-memory` | 1.14.0 | git `caprimoon/dsh-auto-memory` @ `1bbac90` (`v1.14.0`) |
 | `@caprimoon/dsh-live-wallpaper` | 1.2.4 | git `caprimoon/dsh-live-wallpaper` @ `d1a553c` (`v1.2.4`) |
 | `dsh-design-studio` | 2.8.12 | npm |
 | `dshmarket` | 1.88.2 | npm |
@@ -35,12 +35,12 @@ fall back to a letter placeholder.
   usual compatibility and registry checks still run.
 - **Versions mirror the profile, not npm's `latest`.** `dsh-context` is listed at the installed `0.97.0` although npm
   already publishes `0.99.0`; the entry moves when the profile does.
-- `dsh-auto-memory` is my own fork ([caprimoon/dsh-auto-memory-fork](https://github.com/caprimoon/dsh-auto-memory-fork),
-  MIT, forked from `AskTheWay/dsh-auto-memory`), not the npm package: per-turn proactive memory with a judge model,
-  rebuilt session-end consolidation, Markdown/JSON memory export, editable proactive settings, and a slimmer panel
-  (maintenance tab, dreaming, trust-state UI and worktree links removed). It keeps the package name so it replaces the
-  upstream bundle, and is installed from the tag `v1.13.0-fork.3` (commit `fa5ba9e`). The fork ships a prebuilt `lib/`
-  and no `prepare` script, so a git install needs no `allowBuilds` entry.
+- `dsh-auto-memory` is my own build ([caprimoon/dsh-auto-memory](https://github.com/caprimoon/dsh-auto-memory), MIT,
+  based on the original `AskTheWay/dsh-auto-memory`), not the npm package: per-turn proactive memory with a judge model
+  whose ask card shows what will be remembered, rebuilt session-end consolidation, Markdown/JSON memory export,
+  editable proactive settings, and a slimmer panel (maintenance tab, dreaming, trust-state UI and worktree links
+  removed). It keeps the package name so it replaces the upstream bundle, and is installed from the tag `v1.14.0`
+  (commit `1bbac90`). It ships a prebuilt `lib/` and no `prepare` script, so a git install needs no `allowBuilds` entry.
 - **Titles and descriptions are the packages' own.** Where a package ships `locale/en.json` + `locale/zh.json`, the
   `meta.title` / `meta.description` strings are copied verbatim into the matching index entry. Nothing in this index
   paraphrases a plugin it does not maintain.

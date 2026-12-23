@@ -30,8 +30,8 @@ async function npmVersion(pkg, version) {
 const inlineIcon = (file, mime = 'image/svg+xml') =>
   `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`
 
-// My fork of AskTheWay/dsh-auto-memory, published as a GitHub tag (not npm).
-const autoMemoryTs = 1797991900 // fa5ba9e, tag v1.13.0-fork.3, 2026-12-23T02:11:40Z
+// My own build of the dsh-auto-memory memory plugin, published as GitHub tags (not npm).
+const autoMemoryTs = 1797992390 // 1bbac90, tag v1.14.0, 2026-12-23T02:19:50Z
 const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 const agentTeamTs = await npmVersion('dsh-agent-team-presets', '0.4.3')
@@ -81,30 +81,30 @@ const index = {
   },
   plugins: [
     {
-      // My own fork of AskTheWay/dsh-auto-memory. Published as a GitHub tag, so the
-      // source is a pinned commit rather than an npm version.
+      // My own build of the dsh-auto-memory memory plugin. Published as a GitHub tag,
+      // so the source is a pinned commit rather than an npm version.
       name: 'dsh-auto-memory',
-      title: { en: 'Auto Memory (proactive fork)', zh: '自动记忆（主动版）' },
+      title: { en: 'Auto Memory', zh: '自动记忆' },
       description: {
-        en: 'Persistent Markdown memory for DeepSeek Harness. This fork has a model judge every turn and then either writes silently, asks you first, or skips; it rebuilds session-end consolidation on the same channel, adds Markdown/JSON memory export, exposes every proactive setting in the panel, and drops the maintenance tab, dreaming and the trust-state UI.',
-        zh: 'DSH 的持久记忆（纯 Markdown 落盘）。本 fork 每轮由判定模型决定是否值得记：静默写入、先询问你、或跳过；用同一通道重做了会话结束固化，设置页可导出 Markdown/JSON 全量记忆，主动记忆的每个参数都能在面板里调；同时删掉了维护 tab、dreaming 与信任状态 UI。',
+        en: 'Persistent Markdown memory for DeepSeek Harness. A model judge looks at every turn and then either writes silently, asks you first (the card shows the title, type, confidence, reason and a body preview), or skips; session-end consolidation runs on the same channel, the settings page exports Markdown/JSON, every proactive knob is editable in the panel, and the panel keeps only Library / Injection log / Settings.',
+        zh: 'DSH 的持久记忆（纯 Markdown 落盘）。每轮由判定模型决定是否值得记：静默写入、先询问你（卡片会显示标题、类型、置信度、理由与正文预览）或跳过；会话结束固化走同一通道，设置页可导出 Markdown/JSON 全量记忆，主动记忆的每个参数都能在面板里调，面板只保留 记忆库 / 注入记录 / 设置。',
       },
       icon: autoMemoryIcon,
       author: 'caprimoon',
-      homepage: 'https://github.com/caprimoon/dsh-auto-memory-fork#readme',
-      repository: { url: 'https://github.com/caprimoon/dsh-auto-memory-fork' },
+      homepage: 'https://github.com/caprimoon/dsh-auto-memory#readme',
+      repository: { url: 'https://github.com/caprimoon/dsh-auto-memory' },
       metadata: {
         category: 'memory',
         keywords: ['memory', '记忆', '长期记忆', '自动记忆', 'proactive', '主动记忆', 'markdown', 'recall', 'export'],
       },
       versions: [
         {
-          version: '1.13.0-fork.3',
+          version: '1.14.0',
           publishTimestamp: autoMemoryTs,
           source: {
             type: 'git',
-            url: 'https://github.com/caprimoon/dsh-auto-memory-fork',
-            commit: 'fa5ba9e4fb75a9709bed87bf98b4289e39191f09',
+            url: 'https://github.com/caprimoon/dsh-auto-memory',
+            commit: '1bbac906adb0bf5f19251012741eee8fa5e84f66',
           },
         },
       ],

@@ -31,7 +31,7 @@ const inlineIcon = (file, mime = 'image/svg+xml') =>
   `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`
 
 // My fork of AskTheWay/dsh-auto-memory, published as a GitHub tag (not npm).
-const autoMemoryTs = 1797987973 // 9a3528e, tag v1.13.0-fork.2, 2026-12-23T01:06:13Z
+const autoMemoryTs = 1797991900 // fa5ba9e, tag v1.13.0-fork.3, 2026-12-23T02:11:40Z
 const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 const agentTeamTs = await npmVersion('dsh-agent-team-presets', '0.4.3')
@@ -99,12 +99,12 @@ const index = {
       },
       versions: [
         {
-          version: '1.13.0-fork.2',
+          version: '1.13.0-fork.3',
           publishTimestamp: autoMemoryTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-auto-memory-fork',
-            commit: '9a3528e614d634ecf7b9d16ae6711a6362b09765',
+            commit: 'fa5ba9e4fb75a9709bed87bf98b4289e39191f09',
           },
         },
       ],

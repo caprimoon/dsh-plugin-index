@@ -12,7 +12,7 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 
 | Plugin | Version | Source |
 |---|---|---|
-| `dsh-auto-memory` | 1.13.0-fork.2 | git `caprimoon/dsh-auto-memory-fork` @ `9a3528e` (`v1.13.0-fork.2`) |
+| `dsh-auto-memory` | 1.13.0-fork.3 | git `caprimoon/dsh-auto-memory-fork` @ `fa5ba9e` (`v1.13.0-fork.3`) |
 | `@caprimoon/dsh-live-wallpaper` | 1.2.4 | git `caprimoon/dsh-live-wallpaper` @ `d1a553c` (`v1.2.4`) |
 | `dsh-design-studio` | 2.8.12 | npm |
 | `dshmarket` | 1.88.2 | npm |
@@ -39,7 +39,7 @@ fall back to a letter placeholder.
   MIT, forked from `AskTheWay/dsh-auto-memory`), not the npm package: per-turn proactive memory with a judge model,
   rebuilt session-end consolidation, Markdown/JSON memory export, editable proactive settings, and a slimmer panel
   (maintenance tab, dreaming, trust-state UI and worktree links removed). It keeps the package name so it replaces the
-  upstream bundle, and is installed from the tag `v1.13.0-fork.2` (commit `9a3528e`). The fork ships a prebuilt `lib/`
+  upstream bundle, and is installed from the tag `v1.13.0-fork.3` (commit `fa5ba9e`). The fork ships a prebuilt `lib/`
   and no `prepare` script, so a git install needs no `allowBuilds` entry.
 - **Titles and descriptions are the packages' own.** Where a package ships `locale/en.json` + `locale/zh.json`, the
   `meta.title` / `meta.description` strings are copied verbatim into the matching index entry. Nothing in this index

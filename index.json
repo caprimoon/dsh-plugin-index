@@ -308,12 +308,12 @@
       },
       "versions": [
         {
-          "version": "0.10.0",
-          "publishTimestamp": 1797824352,
+          "version": "0.11.0",
+          "publishTimestamp": 1798012329,
           "source": {
             "type": "git",
             "url": "https://github.com/caprimoon/dsh-zentao-panel",
-            "commit": "4f266f61503d5fb27671d2d1f42b8e5dd9cb1ef9"
+            "commit": "4ec047e11b0e0cb8386d04a2a613a155f60de0e0"
           }
         }
       ]

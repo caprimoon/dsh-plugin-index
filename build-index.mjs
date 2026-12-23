@@ -40,7 +40,7 @@ const unionSearchTs = await npmVersion('dsh-union-search', '0.41.84')
 // Git-sourced bundles have no npm publish time; the commit time of the pinned
 // commit is what the card shows.
 const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33Z
-const zentaoPanelTs = 1797824352 // 4f266f6, 2026-12-21T03:39:12.000Z
+const zentaoPanelTs = 1798012329 // 4ec047e, 2026-12-23T07:52:09.000Z, 2026-12-21T03:39:12.000Z
 const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
 // My own fork of mantonlove/dsh-saynext: no statistics panel, no upload.
 const nextlineTs = 1797941390 // 477cc97, tag v1.0.1, 2026-12-22T12:09:50Z
@@ -218,12 +218,12 @@ const index = {
       },
       versions: [
         {
-          version: '0.10.0',
+          version: '0.11.0',
           publishTimestamp: zentaoPanelTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-zentao-panel',
-            commit: '4f266f61503d5fb27671d2d1f42b8e5dd9cb1ef9',
+            commit: '4ec047e11b0e0cb8386d04a2a613a155f60de0e0',
           },
         },
       ],

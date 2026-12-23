@@ -30,7 +30,8 @@ async function npmVersion(pkg, version) {
 const inlineIcon = (file, mime = 'image/svg+xml') =>
   `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`
 
-const autoMemoryTs = await npmVersion('dsh-auto-memory', '1.13.0')
+// My fork of AskTheWay/dsh-auto-memory, published as a GitHub tag (not npm).
+const autoMemoryTs = 1797987973 // 9a3528e, tag v1.13.0-fork.2, 2026-12-23T01:06:13Z
 const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 const agentTeamTs = await npmVersion('dsh-agent-team-presets', '0.4.3')
@@ -44,6 +45,7 @@ const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
 // My own fork of mantonlove/dsh-saynext: no statistics panel, no upload.
 const nextlineTs = 1797941390 // 477cc97, tag v1.0.1, 2026-12-22T12:09:50Z
 
+const autoMemoryIcon = inlineIcon('F:/moon/AI测试/dsh-auto-memory-fork/icon.svg')
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
 const designStudioIcon = inlineIcon(path.join(PROFILE_NM, 'dsh-design-studio/icon.svg'))
 const dshMarketIcon = inlineIcon(path.join(PROFILE_NM, 'dshmarket/assets/logo.svg'))
@@ -79,21 +81,32 @@ const index = {
   },
   plugins: [
     {
-      // This package ships no icon and no locale resources, so the card renders
-      // the package name and its own English description, with a letter
-      // placeholder. Deliberately no title/description override here: an index
-      // that paraphrases a plugin it does not maintain reads as if the author
-      // said it.
+      // My own fork of AskTheWay/dsh-auto-memory. Published as a GitHub tag, so the
+      // source is a pinned commit rather than an npm version.
       name: 'dsh-auto-memory',
-      author: 'AskTheWay',
-      homepage: 'https://github.com/AskTheWay/dsh-auto-memory#readme',
-      repository: { url: 'https://github.com/AskTheWay/dsh-auto-memory' },
+      title: { en: 'Auto Memory (proactive fork)', zh: '自动记忆（主动版）' },
+      description: {
+        en: 'Persistent Markdown memory for DeepSeek Harness. This fork has a model judge every turn and then either writes silently, asks you first, or skips; it rebuilds session-end consolidation on the same channel, adds Markdown/JSON memory export, exposes every proactive setting in the panel, and drops the maintenance tab, dreaming and the trust-state UI.',
+        zh: 'DSH 的持久记忆（纯 Markdown 落盘）。本 fork 每轮由判定模型决定是否值得记：静默写入、先询问你、或跳过；用同一通道重做了会话结束固化，设置页可导出 Markdown/JSON 全量记忆，主动记忆的每个参数都能在面板里调；同时删掉了维护 tab、dreaming 与信任状态 UI。',
+      },
+      icon: autoMemoryIcon,
+      author: 'caprimoon',
+      homepage: 'https://github.com/caprimoon/dsh-auto-memory-fork#readme',
+      repository: { url: 'https://github.com/caprimoon/dsh-auto-memory-fork' },
       metadata: {
         category: 'memory',
-        keywords: ['memory', '记忆', '长期记忆', '自动记忆', 'markdown', 'recall'],
+        keywords: ['memory', '记忆', '长期记忆', '自动记忆', 'proactive', '主动记忆', 'markdown', 'recall', 'export'],
       },
       versions: [
-        { version: '1.13.0', publishTimestamp: autoMemoryTs, source: { type: 'npm' } },
+        {
+          version: '1.13.0-fork.2',
+          publishTimestamp: autoMemoryTs,
+          source: {
+            type: 'git',
+            url: 'https://github.com/caprimoon/dsh-auto-memory-fork',
+            commit: '9a3528e614d634ecf7b9d16ae6711a6362b09765',
+          },
+        },
       ],
     },
     {

@@ -99,12 +99,12 @@
       },
       "versions": [
         {
-          "version": "1.14.0",
-          "publishTimestamp": 1797992390,
+          "version": "1.15.0",
+          "publishTimestamp": 1797994106,
           "source": {
             "type": "git",
             "url": "https://github.com/caprimoon/dsh-auto-memory",
-            "commit": "1bbac906adb0bf5f19251012741eee8fa5e84f66"
+            "commit": "e040a5025937f6dd4afb464f3cf443b5df2f1b4c"
           }
         }
       ]

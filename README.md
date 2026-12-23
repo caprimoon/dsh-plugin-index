@@ -12,7 +12,7 @@ https://caprimoon.github.io/dsh-plugin-index/index.json
 
 | Plugin | Version | Source |
 |---|---|---|
-| `dsh-auto-memory` | 1.14.0 | git `caprimoon/dsh-auto-memory` @ `1bbac90` (`v1.14.0`) |
+| `dsh-auto-memory` | 1.15.0 | git `caprimoon/dsh-auto-memory` @ `e040a50` (`v1.15.0`) |
 | `@caprimoon/dsh-live-wallpaper` | 1.2.4 | git `caprimoon/dsh-live-wallpaper` @ `d1a553c` (`v1.2.4`) |
 | `dsh-design-studio` | 2.8.12 | npm |
 | `dshmarket` | 1.88.2 | npm |
@@ -39,8 +39,9 @@ fall back to a letter placeholder.
   based on the original `AskTheWay/dsh-auto-memory`), not the npm package: per-turn proactive memory with a judge model
   whose ask card shows what will be remembered, rebuilt session-end consolidation, Markdown/JSON memory export,
   editable proactive settings, and a slimmer panel (maintenance tab, dreaming, trust-state UI and worktree links
-  removed). It keeps the package name so it replaces the upstream bundle, and is installed from the tag `v1.14.0`
-  (commit `1bbac90`). It ships a prebuilt `lib/` and no `prepare` script, so a git install needs no `allowBuilds` entry.
+  removed). A judge that skips code-level details keeps implementation trivia out of memory. It keeps the package name
+  so it replaces the upstream bundle, and is installed from the tag `v1.15.0` (commit `e040a50`). It ships a prebuilt
+  `lib/` and no `prepare` script, so a git install needs no `allowBuilds` entry.
 - **Titles and descriptions are the packages' own.** Where a package ships `locale/en.json` + `locale/zh.json`, the
   `meta.title` / `meta.description` strings are copied verbatim into the matching index entry. Nothing in this index
   paraphrases a plugin it does not maintain.

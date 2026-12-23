@@ -31,7 +31,7 @@ const inlineIcon = (file, mime = 'image/svg+xml') =>
   `data:${mime};base64,${fs.readFileSync(file).toString('base64')}`
 
 // My own build of the dsh-auto-memory memory plugin, published as GitHub tags (not npm).
-const autoMemoryTs = 1797992390 // 1bbac90, tag v1.14.0, 2026-12-23T02:19:50Z
+const autoMemoryTs = 1797994106 // e040a50, tag v1.15.0, 2026-12-23T02:48:26Z
 const designStudioTs = await npmVersion('dsh-design-studio', '2.8.12')
 const dshMarketTs = await npmVersion('dshmarket', '1.88.2')
 const agentTeamTs = await npmVersion('dsh-agent-team-presets', '0.4.3')
@@ -99,12 +99,12 @@ const index = {
       },
       versions: [
         {
-          version: '1.14.0',
+          version: '1.15.0',
           publishTimestamp: autoMemoryTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-auto-memory',
-            commit: '1bbac906adb0bf5f19251012741eee8fa5e84f66',
+            commit: 'e040a5025937f6dd4afb464f3cf443b5df2f1b4c',
           },
         },
       ],

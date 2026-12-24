@@ -502,12 +502,12 @@
       },
       "versions": [
         {
-          "version": "1.0.1",
-          "publishTimestamp": 1797941390,
+          "version": "1.0.2",
+          "publishTimestamp": 1798074981,
           "source": {
             "type": "git",
             "url": "https://github.com/caprimoon/dsh-nextline",
-            "commit": "477cc97e79984e89fff3370e9245be03ea14850f"
+            "commit": "0bf1e2219d25622fa357cb7fdcb2e0213324b905"
           }
         }
       ]

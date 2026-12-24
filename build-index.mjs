@@ -43,7 +43,7 @@ const sidebarActivityTs = 1797492333 // ab694ba, tag v1.2.0, 2026-12-17T07:25:33
 const zentaoPanelTs = 1798012329 // 4ec047e, 2026-12-23T07:52:09.000Z, 2026-12-21T03:39:12.000Z
 const infiniteGenTs = 1797482222 // c7d60f4, 2026-12-17T04:37:02Z
 // My own fork of mantonlove/dsh-saynext: no statistics panel, no upload.
-const nextlineTs = 1797941390 // 477cc97, tag v1.0.1, 2026-12-22T12:09:50Z
+const nextlineTs = 1798074981 // 0bf1e22, tag v1.0.2, 2026-12-24T01:16:21Z
 
 const autoMemoryIcon = inlineIcon('F:/moon/AI测试/dsh-auto-memory-fork/icon.svg')
 const liveWallpaperIcon = inlineIcon('F:/moon/AI测试/dsh-live-wallpaper/icon.svg')
@@ -310,9 +310,9 @@ const index = {
     {
       // My own fork of mantonlove/dsh-saynext with the statistics panel and the
       // feedback upload removed. Title and description are copied verbatim from
-      // the package's own locale/zh.json and locale/en.json. The profile still
-      // installs this one from a local link checkout, so the pinned commit can
-      // lag the checkout; tag v1.0.1 is what this entry offers.
+      // the package's own locale/zh.json and locale/en.json. The profile installs
+      // this one from tag v1.0.2, so the pinned commit is exactly what it runs;
+      // 1.0.2 is the release that admits dsh 0.4.0-alpha.x in engines.dsh.
       name: 'dsh-nextline',
       icon: nextlineIcon,
       title: {
@@ -332,12 +332,12 @@ const index = {
       },
       versions: [
         {
-          version: '1.0.1',
+          version: '1.0.2',
           publishTimestamp: nextlineTs,
           source: {
             type: 'git',
             url: 'https://github.com/caprimoon/dsh-nextline',
-            commit: '477cc97e79984e89fff3370e9245be03ea14850f',
+            commit: '0bf1e2219d25622fa357cb7fdcb2e0213324b905',
           },
         },
       ],
